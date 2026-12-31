@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewort" content="width=device-width,initial-scale=1.0">
+        <title> contact me</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!----header section-->
+        <header>
+            <div class="logo">
+                <h3>my portfolio</h3>
+            </div>
+            <!----navigation menu-->
+            <nav>
+                <ul>
+                    <li>
+                        <a href="index.html">home</a>
+                    </li>
+                    <li>
+                        <a href="about.html">about</a>
+                    </li>
+                    <li>
+                        <a href="blog.html">blog</a>
+                    </li>
+                    <li>
+                        <a href="contact.html">contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <!---main contact-->
+        <main>
+            <section class="contact-section">
+                <h1>contact me</h1>
+                <p>thank you for visiting my portfolio. if you have any questions or massages, places use the contact from below</p>
+                <!---contact form-->
+                <form id="contactForm" novalidate>
+                    <lable for="fullname">full name</lable>
+                    <input 
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="enter your full name"
+                    required>
+                    <label for="email">email address</label>
+                    <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="enter your email address"
+                    required>
+                    <label for="subject">subject</label>
+                    <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder=" enter messages subject"
+                    required>
+                    <label for="messages">messages</label>
+                    <textarea
+                    id="messages"
+                    name="messages"
+                    placeholder=" write your message here"
+                    rows="6"
+                    required></textarea>
+                    <button type="submit">
+                        submit
+                    </button>
+                  </form>
+                  <!----success message-->
+                  <p id="successMessage" aria-live="polite"></p>
+            </section>
+        </main>
+        <!----footer-->
+        <footer>
+            <p>&copy; 2025 my personal portfolio, all rights reserved.</p>
+        </footer>
+        <!------javascript file-->
+        <script src="script.js"></script>
+        </script>
+    </body>
+</html>
